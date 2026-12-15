@@ -1,0 +1,699 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HARIBO 氣球燈｜黃色補貨團購 · Smooch Home</title>
+<meta name="description" content="等了兩個月的 HARIBO 氣球燈黃色終於補貨！黃／白兩色 NT$990，任兩顆免運。">
+<meta property="og:title" content="HARIBO 氣球燈｜黃色補貨團購">
+<meta property="og:description" content="韓國一上架就被搶光，黃色終於補貨！NT$990／顆，任兩顆免運">
+<meta property="og:image" content="images/shelf.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFF7E8;
+    --cream-2:#FFEFD2;
+    --yellow:#FFC53D;
+    --yellow-deep:#F5A800;
+    --red:#E3262E;
+    --red-soft:#FFE1DC;
+    --ink:#3B2618;
+    --ink-2:#7A5B45;
+    --line:#EAD6B5;
+    --white:#FFFFFF;
+    --radius:22px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:"Noto Sans TC",system-ui,sans-serif;
+    background:var(--cream);
+    color:var(--ink);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+    padding-bottom:84px;
+  }
+  img{display:block;max-width:100%}
+  .wrap{max-width:560px;margin:0 auto;padding:0 20px}
+  .en{font-family:"Fredoka","Noto Sans TC",sans-serif}
+
+  /* ---------- 頂部跑馬燈 ---------- */
+  .ticker{background:var(--red);color:#fff;overflow:hidden;white-space:nowrap;font-weight:700;font-size:13px;letter-spacing:.08em}
+  .ticker span{display:inline-block;padding:8px 0;animation:tick 22s linear infinite}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* ---------- Hero ---------- */
+  .hero{padding:36px 0 28px;text-align:center;position:relative;overflow:hidden}
+  .hero .glow{position:absolute;left:50%;top:120px;width:420px;height:420px;transform:translateX(-50%);
+    background:radial-gradient(circle,rgba(255,197,61,.55) 0%,rgba(255,197,61,0) 65%);pointer-events:none}
+  .stamp{display:inline-block;background:var(--yellow);color:var(--ink);font-weight:900;font-size:14px;
+    padding:6px 14px;border-radius:999px;border:2px solid var(--ink);transform:rotate(-3deg);box-shadow:3px 3px 0 var(--ink)}
+  .hero h1{font-size:clamp(28px,7.6vw,40px);font-weight:900;line-height:1.3;margin:18px 0 10px;letter-spacing:.01em}
+  .hero h1 .hl{background:linear-gradient(transparent 58%,var(--yellow) 58%);padding:0 4px}
+  .hero .sub{color:var(--ink-2);font-size:15px}
+  .duo{display:flex;justify-content:center;gap:14px;margin:28px 0 8px;position:relative}
+  .duo figure{width:44%;max-width:190px;border-radius:var(--radius);overflow:hidden;background:#000;
+    box-shadow:0 14px 30px -12px rgba(59,38,24,.45);position:relative}
+  .duo figure:first-child{transform:rotate(-3deg) translateY(6px)}
+  .duo figure:last-child{transform:rotate(3deg)}
+  .duo img{width:100%;aspect-ratio:134/260;object-fit:cover}
+  .duo figcaption{position:absolute;left:10px;bottom:10px;background:#fff;color:var(--ink);font-weight:700;font-size:13px;
+    padding:2px 10px;border-radius:999px}
+  .tag-hot{position:absolute;top:12px;left:12px;background:var(--red);color:#fff;font-weight:900;font-size:12px;
+    padding:4px 10px;border-radius:999px;transform:rotate(-6deg);z-index:2;box-shadow:0 4px 10px rgba(227,38,46,.35)}
+  .price-pill{display:inline-flex;align-items:baseline;gap:6px;margin-top:22px;background:#fff;border:2px solid var(--ink);
+    border-radius:999px;padding:6px 20px;box-shadow:3px 3px 0 var(--ink)}
+  .price-pill b{font-family:"Fredoka",sans-serif;font-size:28px;color:var(--red);line-height:1.2}
+  .price-pill small{font-size:13px;color:var(--ink-2)}
+  .cta{display:inline-block;margin-top:18px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;
+    padding:14px 34px;border-radius:999px;font-size:16px}
+
+  /* ---------- 故事 ---------- */
+  .story{background:#fff;border-radius:var(--radius);padding:26px 22px;margin:8px 0 26px;position:relative;
+    border:2px dashed var(--line)}
+  .story p{font-size:15.5px}
+  .story p+p{margin-top:12px}
+  .story .note{font-size:13.5px;color:var(--ink-2)}
+  .bubble{position:absolute;top:-14px;left:20px;background:var(--red);color:#fff;font-size:13px;font-weight:700;
+    padding:3px 12px;border-radius:999px}
+
+  /* ---------- 區塊標題 ---------- */
+  .sec-title{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:900;margin:34px 0 16px}
+  .sec-title .num{font-family:"Fredoka",sans-serif;width:34px;height:34px;border-radius:50%;background:var(--yellow);
+    display:grid;place-items:center;font-size:16px;border:2px solid var(--ink)}
+
+  /* ---------- 開燈方式 ---------- */
+  .ways{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .way{background:#fff;border-radius:var(--radius);overflow:hidden;border:2px solid var(--ink)}
+  .way img{width:100%;aspect-ratio:1/1.1;object-fit:cover}
+  .way .t{padding:12px 14px 14px}
+  .way .t b{display:block;font-size:16px}
+  .way .t span{font-size:13.5px;color:var(--ink-2)}
+  .way .n{font-family:"Fredoka",sans-serif;color:var(--red);margin-right:4px}
+
+  /* ---------- 特色 ---------- */
+  .feats{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .feat{background:#fff;border-radius:18px;padding:16px 14px;display:flex;flex-direction:column;gap:6px}
+  .feat .ic{width:42px;height:42px;border-radius:13px;background:var(--cream-2);display:grid;place-items:center;font-size:21px}
+  .feat b{display:block;font-size:15px;line-height:1.4;margin-top:2px}
+  .feat span{font-size:13px;color:var(--ink-2);line-height:1.55}
+  .photo-wide{border-radius:var(--radius);overflow:hidden;margin-top:12px}
+  .photo-wide img{width:100%;aspect-ratio:300/238;object-fit:cover}
+
+  /* ---------- 長圖 ---------- */
+  .longimg{background:#fff;border-radius:var(--radius);padding:16px;border:2px solid var(--line)}
+  .longimg .hint{font-size:13.5px;color:var(--ink-2);margin-bottom:12px}
+  .longimg .frame{max-height:720px;overflow:hidden;position:relative;border-radius:14px;transition:max-height .5s ease}
+  .longimg .frame.open{max-height:none}
+  .longimg .frame:not(.open)::after{content:"";position:absolute;left:0;right:0;bottom:0;height:140px;
+    background:linear-gradient(rgba(255,255,255,0),#fff)}
+  .longimg .frame img{width:100%}
+  .more-btn{display:block;width:100%;margin-top:12px;background:var(--cream);border:2px solid var(--ink);border-radius:999px;
+    padding:11px;font:700 15px "Noto Sans TC",sans-serif;color:var(--ink);cursor:pointer}
+
+  /* ---------- 購買須知 ---------- */
+  .rules{background:var(--red-soft);border-radius:var(--radius);padding:20px 22px}
+  .rules li{list-style:none;padding-left:22px;position:relative;font-size:14.5px}
+  .rules li+li{margin-top:6px}
+  .rules li::before{content:"●";position:absolute;left:0;color:var(--red);font-size:11px;top:5px}
+
+  /* ---------- 下單 ---------- */
+  .order{background:#fff;border-radius:28px;padding:26px 20px 24px;margin-top:14px;border:2px solid var(--ink);box-shadow:5px 5px 0 var(--ink)}
+  .order h2{font-size:24px;font-weight:900;text-align:center}
+  .order .lead{text-align:center;color:var(--ink-2);font-size:14px;margin-bottom:18px}
+  .pick{display:flex;gap:14px;align-items:center;padding:14px;border-radius:18px;border:2px solid var(--line);transition:.2s}
+  .pick+.pick{margin-top:10px}
+  .pick.on{border-color:var(--yellow-deep);background:#FFFAEE}
+  .pick img{width:64px;height:84px;object-fit:cover;border-radius:12px;flex:none}
+  .pick .info{flex:1}
+  .pick .info b{font-size:16.5px}
+  .pick .info small{display:block;font-size:12.5px;color:var(--ink-2)}
+  .pick .badge{display:inline-block;font-size:11.5px;font-weight:700;padding:1px 8px;border-radius:999px;margin-left:4px;vertical-align:2px}
+  .badge.hot{background:var(--red);color:#fff}
+  .badge.calm{background:#E9F2E2;color:#4E7A3A}
+  .stepper{display:flex;align-items:center;border:2px solid var(--ink);border-radius:999px;overflow:hidden;flex:none}
+  .stepper button{width:36px;height:36px;border:0;background:#fff;font:700 20px "Fredoka",sans-serif;color:var(--ink);cursor:pointer}
+  .stepper button:active{background:var(--cream-2)}
+  .stepper output{width:32px;text-align:center;font:600 17px "Fredoka",sans-serif}
+
+  .ship-tip{margin:14px 0 0;font-size:13.5px;text-align:center;padding:9px 12px;border-radius:12px;background:var(--cream);font-weight:500}
+  .ship-tip.free{background:#E9F2E2;color:#3E6B2C}
+
+  .sum{margin:16px 0 4px;padding:14px 16px;border-radius:16px;background:var(--cream)}
+  .sum div{display:flex;justify-content:space-between;font-size:14.5px}
+  .sum .total{margin-top:6px;padding-top:8px;border-top:1.5px dashed var(--line);font-weight:900;font-size:17px}
+  .sum .total span:last-child{color:var(--red);font-family:"Fredoka",sans-serif;font-size:22px}
+
+  .fields{margin-top:20px;display:grid;gap:14px}
+  .field label{display:block;font-weight:700;font-size:14.5px;margin-bottom:5px}
+  .field label em{color:var(--red);font-style:normal}
+  .field label small{font-weight:400;color:var(--ink-2);font-size:12.5px;margin-left:4px}
+  .field input,.field textarea{width:100%;font:16px "Noto Sans TC",sans-serif;padding:12px 14px;border:2px solid var(--line);
+    border-radius:14px;background:#FFFDF8;color:var(--ink);outline:none;transition:border-color .15s}
+  .field input:focus,.field textarea:focus{border-color:var(--yellow-deep)}
+  .field textarea{min-height:76px;resize:vertical}
+  .row2{display:grid;grid-template-columns:1.4fr 1fr;gap:10px}
+  .field .err{display:none;color:var(--red);font-size:12.5px;margin-top:4px}
+  .field.bad input{border-color:var(--red)}
+  .field.bad .err{display:block}
+  .store-link{font-size:12.5px;color:var(--ink-2)}
+  .store-link a{color:var(--ink)}
+  [hidden]{display:none!important}
+  .picker{display:grid;gap:8px}
+  .picker-title{font-weight:700;font-size:14.5px}
+  .picker-title em{color:var(--red);font-style:normal}
+  .picker-title small{font-weight:400;color:var(--ink-2);font-size:12.5px;margin-left:4px}
+  .sel-row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .picker select,.picker .filter{width:100%;font:16px "Noto Sans TC",sans-serif;padding:12px 12px;border:2px solid var(--line);
+    border-radius:14px;background:#FFFDF8;color:var(--ink);outline:none;-webkit-appearance:none;appearance:none}
+  .picker select{background-image:linear-gradient(45deg,transparent 50%,var(--ink) 50%),linear-gradient(135deg,var(--ink) 50%,transparent 50%);
+    background-position:calc(100% - 18px) 52%,calc(100% - 13px) 52%;background-size:5px 5px;background-repeat:no-repeat;padding-right:30px}
+  .picker select:disabled{opacity:.5}
+  .picker select:focus,.picker .filter:focus{border-color:var(--yellow-deep)}
+  .picked{background:#E9F2E2;color:#3E6B2C;border-radius:12px;padding:9px 12px;font-size:13.5px;line-height:1.5}
+  .picker-msg{font-size:12.5px;color:var(--ink-2);min-height:0}
+  .picker-msg:empty{display:none}
+  .picker .err{display:none;color:var(--red);font-size:12.5px}
+  .picker.bad .err{display:block}
+  .picker.bad #selStore{border-color:var(--red)}
+  .link-btn{background:none;border:0;padding:0;font:13px "Noto Sans TC",sans-serif;color:var(--ink-2);text-decoration:underline;cursor:pointer;justify-self:start}
+
+  .agree{display:flex;gap:10px;align-items:flex-start;margin-top:6px;padding:14px;border-radius:14px;background:var(--red-soft);
+    font-size:14px;cursor:pointer}
+  .agree input{width:20px;height:20px;margin-top:3px;accent-color:var(--red);flex:none}
+  .submit{width:100%;margin-top:18px;padding:16px;border:0;border-radius:999px;background:var(--red);color:#fff;
+    font:900 17px "Noto Sans TC",sans-serif;letter-spacing:.06em;cursor:pointer;box-shadow:0 6px 0 #A9161D}
+  .submit:active{transform:translateY(3px);box-shadow:0 3px 0 #A9161D}
+  .submit:disabled{opacity:.55;cursor:not-allowed}
+  .form-msg{margin-top:10px;text-align:center;color:var(--red);font-size:13.5px;min-height:1em}
+
+  /* ---------- 完成 ---------- */
+  .done{display:none}
+  .done-head{text-align:center;padding:4px 0 18px}
+  .done-head .check{width:58px;height:58px;margin:0 auto;border-radius:50%;background:var(--yellow);border:2px solid var(--ink);
+    display:grid;place-items:center;font-size:28px;box-shadow:3px 3px 0 var(--ink)}
+  .done-head h2{margin:14px 0 2px;font-size:23px}
+  .done-head p{color:var(--ink-2);font-size:13.5px}
+  .card{border:2px solid var(--line);border-radius:18px;padding:16px;margin-top:12px;background:#FFFDF8}
+  .card h3{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:900;margin-bottom:10px;padding-bottom:10px;border-bottom:1.5px dashed var(--line)}
+  .card h3 .n{font-family:"Fredoka",sans-serif;width:24px;height:24px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:13px;flex:none}
+  .kv{display:flex;justify-content:space-between;gap:14px;font-size:14.5px;padding:3px 0}
+  .kv span:first-child{color:var(--ink-2);flex:none}
+  .kv span:last-child{text-align:right;word-break:break-all}
+  .kv.total{margin-top:8px;padding-top:10px;border-top:1.5px solid var(--line);font-weight:900}
+  .kv.total span:first-child{color:var(--ink)}
+  .kv.total span:last-child{color:var(--red);font-family:"Fredoka",sans-serif;font-size:22px;line-height:1.2}
+  .kv small{display:block;color:var(--ink-2);font-size:12px;line-height:1.5}
+  .card.pay{background:#FFF4D6;border-color:var(--yellow-deep)}
+  .steps{list-style:none;display:grid;gap:12px}
+  .steps li{display:flex;gap:10px;font-size:14.5px;line-height:1.6}
+  .steps li>i{font-style:normal;flex:none;width:22px;height:22px;margin-top:2px;border-radius:50%;background:var(--yellow);border:1.5px solid var(--ink);
+    display:grid;place-items:center;font:600 12px "Fredoka",sans-serif}
+  .bank{background:#fff;border-radius:14px;padding:10px 12px;margin-top:6px;display:grid;gap:6px}
+  .bank div{display:flex;align-items:center;justify-content:space-between;gap:10px;font-size:14px}
+  .bank div span:first-child{color:var(--ink-2);flex:none}
+  .bank b{font-family:"Fredoka","Noto Sans TC",sans-serif;font-size:16px;letter-spacing:.02em}
+  .copy{flex:none;border:1.5px solid var(--ink);background:#fff;border-radius:999px;font:700 12px "Noto Sans TC",sans-serif;padding:3px 10px;cursor:pointer;color:var(--ink)}
+  .copy.ok{background:var(--ink);color:#fff}
+  .memo{display:inline-block;background:var(--red);color:#fff;font-weight:900;padding:0 8px;border-radius:6px}
+  .done .ig{display:block;text-align:center;margin-top:16px;background:var(--ink);color:#fff;text-decoration:none;font-weight:700;padding:14px;border-radius:999px}
+  .done .foot{text-align:center;font-size:12.5px;color:var(--ink-2);margin-top:10px}
+
+  footer{text-align:center;color:var(--ink-2);font-size:12.5px;padding:40px 0 20px}
+  footer a{color:var(--ink-2)}
+
+  /* ---------- 底部固定列 ---------- */
+  .bar{position:fixed;left:0;right:0;bottom:0;z-index:20;background:rgba(255,255,255,.96);backdrop-filter:blur(8px);
+    border-top:1.5px solid var(--line);transform:translateY(0);transition:transform .25s}
+  .bar.hide{transform:translateY(110%)}
+  .bar .in{max-width:560px;margin:0 auto;padding:12px 20px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;gap:12px}
+  .bar .txt{flex:1;font-size:13px;color:var(--ink-2);line-height:1.4}
+  .bar .txt b{display:block;color:var(--ink);font-size:16px;font-family:"Fredoka","Noto Sans TC",sans-serif}
+  .bar a{background:var(--red);color:#fff;text-decoration:none;font-weight:900;padding:12px 24px;border-radius:999px;font-size:15px}
+</style>
+</head>
+<body>
+
+<div class="ticker"><span>
+  黃色補貨到！　★　NT$990／顆　★　任兩顆免運　★　黃色容易缺貨，喜歡請早點下單　★
+  黃色補貨到！　★　NT$990／顆　★　任兩顆免運　★　黃色容易缺貨，喜歡請早點下單　★
+</span></div>
+
+<header class="hero">
+  <div class="glow"></div>
+  <div class="wrap">
+    <span class="stamp">等了兩個月・黃色補貨到！</span>
+    <h1>等補貨等超久的<br><span class="hl en">HARIBO</span> 氣球燈！</h1>
+    <p class="sub">在韓國一上架就被搶光</p>
+
+    <div class="duo">
+      <figure><span class="tag-hot">韓國人都選黃</span><img src="images/yellow.jpg" alt="HARIBO 氣球燈 黃色"><figcaption>黃色</figcaption></figure>
+      <figure><img src="images/white.jpg" alt="HARIBO 氣球燈 白色"><figcaption>白色</figcaption></figure>
+    </div>
+
+    <div class="price-pill"><b>NT$990</b><small>／顆・任兩顆免運</small></div><br>
+    <a class="cta" href="#order">我要下單 ↓</a>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="story">
+    <span class="bubble">團主碎碎念</span>
+    <p>等了兩個月，終於等到<b>黃色補貨</b>！<br>韓國人都買黃色（比較可愛？！）</p>
+  </section>
+
+  <h2 class="sec-title"><span class="num">1</span>兩種開燈方式</h2>
+  <div class="ways">
+    <div class="way">
+      <img src="images/touch.jpg" alt="輕拍開燈" loading="lazy">
+      <div class="t"><b><span class="n">①</span>拍拍燈</b><span>輕拍就會亮</span></div>
+    </div>
+    <div class="way">
+      <img src="images/pull.jpg" alt="拉氣球線開燈" loading="lazy">
+      <div class="t"><b><span class="n">②</span>拉氣球線</b><span>拉一下下方的氣球線</span></div>
+    </div>
+  </div>
+
+  <h2 class="sec-title"><span class="num">2</span>小小一顆，功能很多</h2>
+  <div class="feats">
+    <div class="feat"><div class="ic">💡</div><b>三段式亮度調節</b><span>睡前微光、氣氛燈、看書補光，輕拍切換</span></div>
+    <div class="feat"><div class="ic">⏱️</div><b>30 分鐘定時關燈</b><span>開著睡也不怕，時間到自動關</span></div>
+    <div class="feat"><div class="ic">🫧</div><b>柔軟親膚矽膠材質</b><span>軟軟 Q Q 的，重量很輕</span></div>
+    <div class="feat"><div class="ic">🔌</div><b>USB-C 充電設計</b><span>常用的充電線就能充，不用專用線</span></div>
+    <div class="feat"><div class="ic">📌</div><b>附背膠式壁掛掛勾</b><span>黏上牆就能直接掛</span></div>
+    <div class="feat"><div class="ic">🎈</div><b>黃色、白色兩款可選</b><span>黃色容易缺貨，喜歡請早點下單</span></div>
+  </div>
+  <div class="photo-wide"><img src="images/shelf.jpg" alt="黃色氣球燈放在書櫃" loading="lazy"></div>
+
+  <h2 class="sec-title"><span class="num">3</span>韓國原廠長圖</h2>
+  <div class="longimg">
+    <p class="hint">韓文介紹圖，先給大家看看實際樣子與細節 👀</p>
+    <div class="frame" id="frame">
+      <img src="images/detail-1.jpg" alt="原廠介紹長圖 1" loading="lazy">
+      <img src="images/detail-2.jpg" alt="原廠介紹長圖 2" loading="lazy">
+    </div>
+    <button class="more-btn" id="moreBtn" type="button">展開完整長圖 ↓</button>
+  </div>
+
+  <h2 class="sec-title"><span class="num">4</span>購買須知</h2>
+  <ul class="rules">
+    <li>兩個顏色：黃／白，NT$990／顆</li>
+    <li>7-11 交貨便，運費 $60，<b>任兩顆免運</b>（黃白可混搭）</li>
+    <li><b>黃色比較容易缺貨</b>，喜歡黃色的建議盡早下單！</li>
+    <li>白色倒是不急，目前還沒看過缺貨 🤣</li>
+  </ul>
+
+  <!-- ================= 下單 ================= -->
+  <section class="order" id="order">
+    <form id="orderForm" novalidate>
+      <h2>我要下單</h2>
+      <p class="lead">選好顏色與數量，填寫取貨資料</p>
+
+      <div class="pick" data-color="yellow">
+        <img src="images/yellow.jpg" alt="">
+        <div class="info"><b>黃色</b><span class="badge hot">易缺貨</span><small>NT$990</small></div>
+        <div class="stepper"><button type="button" data-d="-1" aria-label="減少黃色">−</button><output id="q-yellow">0</output><button type="button" data-d="1" aria-label="增加黃色">+</button></div>
+      </div>
+      <div class="pick" data-color="white">
+        <img src="images/white.jpg" alt="">
+        <div class="info"><b>白色</b><span class="badge calm">庫存穩定</span><small>NT$990</small></div>
+        <div class="stepper"><button type="button" data-d="-1" aria-label="減少白色">−</button><output id="q-white">0</output><button type="button" data-d="1" aria-label="增加白色">+</button></div>
+      </div>
+
+      <p class="ship-tip" id="shipTip">再選 2 顆就免運囉！</p>
+
+      <div class="sum">
+        <div><span>商品小計</span><span id="s-sub">$0</span></div>
+        <div><span>運費</span><span id="s-ship">—</span></div>
+        <div class="total"><span>應付金額</span><span id="s-total">$0</span></div>
+      </div>
+
+      <div class="fields">
+        <div class="field" id="f-name">
+          <label for="name">收件人姓名 <em>*</em><small>請填真實姓名，取貨需核對</small></label>
+          <input id="name" name="name" autocomplete="name">
+          <p class="err">請填寫收件人姓名</p>
+        </div>
+        <div class="field" id="f-phone">
+          <label for="phone">手機號碼 <em>*</em></label>
+          <input id="phone" name="phone" inputmode="numeric" autocomplete="tel" placeholder="09xxxxxxxx" maxlength="10">
+          <p class="err">請填寫 09 開頭的 10 碼手機號碼</p>
+        </div>
+        <div class="field" id="f-ig">
+          <label for="ig">IG 帳號 <em>*</em><small>聯繫訂單用</small></label>
+          <input id="ig" name="ig" autocomplete="off" placeholder="@your_ig">
+          <p class="err">請填寫 IG 帳號</p>
+        </div>
+        <div class="picker" id="picker">
+          <p class="picker-title">7-11 取貨門市 <em>*</em><small>選好門市會自動帶入店號</small></p>
+          <div class="sel-row">
+            <select id="selCity" aria-label="縣市"><option value="">縣市</option></select>
+            <select id="selTown" aria-label="行政區" disabled><option value="">行政區</option></select>
+          </div>
+          <input id="storeFilter" class="filter" placeholder="輸入門市名稱或路名篩選（選填）" hidden>
+          <select id="selStore" aria-label="門市" disabled><option value="">先選縣市與行政區</option></select>
+          <p class="picked" id="picked" hidden></p>
+          <p class="picker-msg" id="pickerMsg"></p>
+          <p class="err" id="pickErr">請選擇取貨門市</p>
+          <button type="button" class="link-btn" id="toManual">找不到門市？改成手動填寫</button>
+        </div>
+        <div class="row2" id="manualBox" hidden>
+          <div class="field" id="f-store">
+            <label for="store">7-11 門市名稱 <em>*</em></label>
+            <input id="store" name="store" placeholder="例：文心門市">
+            <p class="err">請填寫門市名稱</p>
+          </div>
+          <div class="field" id="f-storeid">
+            <label for="storeId">門市店號 <em>*</em></label>
+            <input id="storeId" name="storeId" inputmode="numeric" maxlength="6" placeholder="6 碼">
+            <p class="err">店號為 6 碼數字</p>
+          </div>
+        </div>
+        <p class="store-link" id="manualLink" hidden>不知道店號？<a href="https://emap.pcsc.com.tw/" target="_blank" rel="noopener">查詢 7-11 門市</a>　<button type="button" class="link-btn" id="toPicker">改回選單</button></p>
+        <div class="field">
+          <label for="note">備註<small>選填</small></label>
+          <textarea id="note" name="note"></textarea>
+        </div>
+        <label class="agree"><input type="checkbox" id="agree"><span>我了解這是團購預購商品，<b>下單後不棄單</b>，並會依指示完成付款。</span></label>
+        <label class="agree"><input type="checkbox" id="agree2"><span>我了解<b>大約兩週出貨</b>，如果要聖誕節送禮可能會來不及，已斟酌後下單。</span></label>
+      </div>
+
+      <button class="submit" id="submitBtn" type="submit">送出訂單</button>
+      <p class="form-msg" id="formMsg"></p>
+    </form>
+
+    <div class="done" id="done">
+      <div class="done-head">
+        <div class="check">🎈</div>
+        <h2>訂單已送出！</h2>
+        <p>請截圖保存這個畫面，並完成下方付款步驟</p>
+      </div>
+
+      <div class="card">
+        <h3><span class="n">1</span>訂購內容</h3>
+        <div id="recapItems"></div>
+      </div>
+
+      <div class="card">
+        <h3><span class="n">2</span>取貨資訊</h3>
+        <div id="recapShip"></div>
+      </div>
+
+      <div class="card pay">
+        <h3><span class="n">3</span>付款方式</h3>
+        <ol class="steps">
+          <li><i>1</i><div>匯款 <b id="payAmt"></b> 至以下帳戶：
+            <div class="bank">
+              <div><span>銀行</span><b>彰化銀行（009）</b></div>
+              <div><span>帳號</span><b id="acct">22005113364100</b><button type="button" class="copy" data-copy="22005113364100">複製</button></div>
+              <div><span>金額</span><b id="payAmt2"></b><button type="button" class="copy" id="copyAmt">複製</button></div>
+            </div></div></li>
+          <li><i>2</i><div>匯款備註請填 <span class="memo">氣球燈</span></div></li>
+          <li><i>3</i><div>匯款後私訊 IG <b>@smooch_home</b>，附上<b>帳號末五碼</b>＋<b>這個畫面截圖</b>，完成對帳 🙏</div></li>
+        </ol>
+      </div>
+
+      <a class="ig" href="https://ig.me/m/smooch_home" target="_blank" rel="noopener">私訊 @smooch_home</a>
+      <p class="foot">下單後約兩週出貨，出貨前會再通知</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  © Smooch Home ・ <a href="https://www.instagram.com/smooch_home/" target="_blank" rel="noopener">@smooch_home</a> ・ <a href="https://smooch.tw" target="_blank" rel="noopener">smooch.tw</a>
+</footer>
+
+<div class="bar" id="bar">
+  <div class="in">
+    <div class="txt"><b>NT$990／顆</b>任兩顆免運・黃色易缺貨</div>
+    <a href="#order">立即下單</a>
+  </div>
+</div>
+
+<script>
+/* ===== 設定：貼上 Google Apps Script 部署網址 ===== */
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwCQSc0FKIwEbsB362KTLHpkvaYfa3AEQ_1jqtXZERF-2I_VM5rGaBqqkJ5gVQ1lscpxQ/exec";
+const PRICE = 990;
+const SHIPPING = 60;
+const FREE_QTY = 2;
+/* ============================================== */
+
+const qty = { yellow: 0, white: 0 };
+const $ = id => document.getElementById(id);
+const money = n => "$" + n.toLocaleString();
+
+function calc(){
+  const n = qty.yellow + qty.white;
+  const sub = n * PRICE;
+  const ship = n === 0 ? 0 : (n >= FREE_QTY ? 0 : SHIPPING);
+  return { n, sub, ship, total: sub + ship };
+}
+
+function render(){
+  const c = calc();
+  $("q-yellow").textContent = qty.yellow;
+  $("q-white").textContent = qty.white;
+  document.querySelectorAll(".pick").forEach(p => p.classList.toggle("on", qty[p.dataset.color] > 0));
+  $("s-sub").textContent = money(c.sub);
+  $("s-ship").textContent = c.n === 0 ? "—" : (c.ship === 0 ? "免運 🎉" : money(c.ship));
+  $("s-total").textContent = money(c.total);
+  const tip = $("shipTip");
+  if (c.n >= FREE_QTY){ tip.textContent = "已達免運！🎉"; tip.classList.add("free"); }
+  else { tip.textContent = c.n === 0 ? "任兩顆免運（黃白可混搭）" : "再 1 顆就免運囉！"; tip.classList.remove("free"); }
+}
+
+document.querySelectorAll(".pick").forEach(p => {
+  p.querySelectorAll("button").forEach(b => b.addEventListener("click", () => {
+    const k = p.dataset.color;
+    qty[k] = Math.max(0, Math.min(20, qty[k] + Number(b.dataset.d)));
+    $("formMsg").textContent = "";
+    render();
+  }));
+});
+
+/* 長圖展開 */
+$("moreBtn").addEventListener("click", () => {
+  const f = $("frame"), open = f.classList.toggle("open");
+  $("moreBtn").textContent = open ? "收合長圖 ↑" : "展開完整長圖 ↓";
+  if (!open) f.scrollIntoView({ behavior: "smooth", block: "start" });
+});
+
+/* 下單區出現時隱藏底部列 */
+new IntersectionObserver(es => es.forEach(e => $("bar").classList.toggle("hide", e.isIntersecting)), { threshold: 0.05 })
+  .observe($("order"));
+
+/* ===== 7-11 門市選單 ===== */
+const TOWNS = {
+  "台北市":"中正區 大同區 中山區 松山區 大安區 萬華區 信義區 士林區 北投區 內湖區 南港區 文山區",
+  "新北市":"板橋區 三重區 中和區 永和區 新莊區 新店區 樹林區 鶯歌區 三峽區 淡水區 汐止區 瑞芳區 土城區 蘆洲區 五股區 泰山區 林口區 深坑區 石碇區 坪林區 三芝區 石門區 八里區 平溪區 雙溪區 貢寮區 金山區 萬里區 烏來區",
+  "基隆市":"仁愛區 信義區 中正區 中山區 安樂區 暖暖區 七堵區",
+  "桃園市":"桃園區 中壢區 大溪區 楊梅區 蘆竹區 大園區 龜山區 八德區 龍潭區 平鎮區 新屋區 觀音區 復興區",
+  "新竹市":"東區 北區 香山區",
+  "新竹縣":"竹北市 竹東鎮 新埔鎮 關西鎮 湖口鄉 新豐鄉 芎林鄉 橫山鄉 北埔鄉 寶山鄉 峨眉鄉 尖石鄉 五峰鄉",
+  "苗栗縣":"苗栗市 頭份市 竹南鎮 苑裡鎮 通霄鎮 後龍鎮 卓蘭鎮 大湖鄉 公館鄉 銅鑼鄉 南庄鄉 頭屋鄉 三義鄉 西湖鄉 造橋鄉 三灣鄉 獅潭鄉 泰安鄉",
+  "台中市":"中區 東區 南區 西區 北區 北屯區 西屯區 南屯區 太平區 大里區 霧峰區 烏日區 豐原區 后里區 石岡區 東勢區 和平區 新社區 潭子區 大雅區 神岡區 大肚區 沙鹿區 龍井區 梧棲區 清水區 大甲區 外埔區 大安區",
+  "彰化縣":"彰化市 員林市 鹿港鎮 和美鎮 溪湖鎮 田中鎮 北斗鎮 二林鎮 線西鄉 伸港鄉 福興鄉 秀水鄉 花壇鄉 芬園鄉 大村鄉 埔鹽鄉 埔心鄉 永靖鄉 社頭鄉 二水鄉 田尾鄉 埤頭鄉 芳苑鄉 大城鄉 竹塘鄉 溪州鄉",
+  "南投縣":"南投市 埔里鎮 草屯鎮 竹山鎮 集集鎮 名間鄉 鹿谷鄉 中寮鄉 魚池鄉 國姓鄉 水里鄉 信義鄉 仁愛鄉",
+  "雲林縣":"斗六市 斗南鎮 虎尾鎮 西螺鎮 土庫鎮 北港鎮 古坑鄉 大埤鄉 莿桐鄉 林內鄉 二崙鄉 崙背鄉 麥寮鄉 東勢鄉 褒忠鄉 台西鄉 元長鄉 四湖鄉 口湖鄉 水林鄉",
+  "嘉義市":"東區 西區",
+  "嘉義縣":"太保市 朴子市 布袋鎮 大林鎮 民雄鄉 溪口鄉 新港鄉 六腳鄉 東石鄉 義竹鄉 鹿草鄉 水上鄉 中埔鄉 竹崎鄉 梅山鄉 番路鄉 大埔鄉 阿里山鄉",
+  "台南市":"中西區 東區 南區 北區 安平區 安南區 永康區 歸仁區 新化區 左鎮區 玉井區 楠西區 南化區 仁德區 關廟區 龍崎區 官田區 麻豆區 佳里區 西港區 七股區 將軍區 學甲區 北門區 新營區 後壁區 白河區 東山區 六甲區 下營區 柳營區 鹽水區 善化區 大內區 山上區 新市區 安定區",
+  "高雄市":"新興區 前金區 苓雅區 鹽埕區 鼓山區 旗津區 前鎮區 三民區 楠梓區 小港區 左營區 仁武區 大社區 岡山區 路竹區 阿蓮區 田寮區 燕巢區 橋頭區 梓官區 彌陀區 永安區 湖內區 鳳山區 大寮區 林園區 鳥松區 大樹區 旗山區 美濃區 六龜區 內門區 杉林區 甲仙區 桃源區 那瑪夏區 茂林區 茄萣區",
+  "屏東縣":"屏東市 潮州鎮 東港鎮 恆春鎮 萬丹鄉 長治鄉 麟洛鄉 九如鄉 里港鄉 鹽埔鄉 高樹鄉 萬巒鄉 內埔鄉 竹田鄉 新埤鄉 枋寮鄉 新園鄉 崁頂鄉 林邊鄉 南州鄉 佳冬鄉 琉球鄉 車城鄉 滿州鄉 枋山鄉 三地門鄉 霧台鄉 瑪家鄉 泰武鄉 來義鄉 春日鄉 獅子鄉 牡丹鄉",
+  "宜蘭縣":"宜蘭市 羅東鎮 蘇澳鎮 頭城鎮 礁溪鄉 壯圍鄉 員山鄉 冬山鄉 五結鄉 三星鄉 大同鄉 南澳鄉",
+  "花蓮縣":"花蓮市 鳳林鎮 玉里鎮 新城鄉 吉安鄉 壽豐鄉 光復鄉 豐濱鄉 瑞穗鄉 富里鄉 秀林鄉 萬榮鄉 卓溪鄉",
+  "台東縣":"台東市 成功鎮 關山鎮 卑南鄉 鹿野鄉 池上鄉 東河鄉 長濱鄉 太麻里鄉 大武鄉 綠島鄉 海端鄉 延平鄉 金峰鄉 達仁鄉 蘭嶼鄉",
+  "澎湖縣":"馬公市 湖西鄉 白沙鄉 西嶼鄉 望安鄉 七美鄉",
+  "金門縣":"金城鎮 金湖鎮 金沙鎮 金寧鄉 烈嶼鄉 烏坵鄉",
+  "連江縣":"南竿鄉 北竿鄉 莒光鄉 東引鄉"
+};
+/* 門市資料：選縣市時就先整個縣市一起抓，選行政區時通常已經好了 */
+const cityCache = {};   // city -> Promise<{town: stores[]}>
+function prefetchCity(city){
+  if (!cityCache[city]){
+    const url = `${SCRIPT_URL}?action=city&city=${encodeURIComponent(city)}&towns=${encodeURIComponent(TOWNS[city].split(" ").join(","))}`;
+    cityCache[city] = fetch(url).then(r => r.json()).then(j => { if (!j.ok) throw new Error(j.error); return j.towns || {}; })
+      .catch(err => { delete cityCache[city]; throw err; });
+  }
+  return cityCache[city];
+}
+async function getStores(city, town){
+  try{
+    const towns = await prefetchCity(city);
+    if (towns[town] && towns[town].length) return towns[town];
+  }catch(e){}
+  // 備援：只查單一行政區
+  const r = await fetch(`${SCRIPT_URL}?action=stores&city=${encodeURIComponent(city)}&town=${encodeURIComponent(town)}`);
+  const j = await r.json();
+  if (!j.ok) throw new Error(j.error || "fail");
+  return j.stores || [];
+}
+/* 一進頁面先叫醒 Apps Script，減少第一次等待 */
+fetch(`${SCRIPT_URL}?action=ping`).catch(() => {});
+
+let storeList = [];
+let pickedAddr = "";
+const opt = (val, text) => { const o = document.createElement("option"); o.value = val; o.textContent = text; return o; };
+
+Object.keys(TOWNS).forEach(c => $("selCity").appendChild(opt(c, c)));
+
+function resetStore(text){
+  const s = $("selStore");
+  s.innerHTML = ""; s.appendChild(opt("", text)); s.disabled = true;
+  $("storeFilter").hidden = true; $("storeFilter").value = "";
+  $("picked").hidden = true; $("store").value = ""; $("storeId").value = "";
+  storeList = [];
+}
+
+$("selCity").addEventListener("change", () => {
+  const t = $("selTown"), c = $("selCity").value;
+  t.innerHTML = ""; t.appendChild(opt("", "行政區"));
+  if (c) TOWNS[c].split(" ").forEach(x => t.appendChild(opt(x, x)));
+  t.disabled = !c;
+  resetStore("先選縣市與行政區");
+  $("pickerMsg").textContent = "";
+  if (c) prefetchCity(c).catch(() => {});
+});
+
+$("selTown").addEventListener("change", async () => {
+  const city = $("selCity").value, town = $("selTown").value;
+  if (!town){ resetStore("先選縣市與行政區"); return; }
+  resetStore("門市載入中…");
+  $("pickerMsg").textContent = "";
+  try{
+    const list = await getStores(city, town);
+    if ($("selTown").value !== town || $("selCity").value !== city) return;   // 使用者已換區
+    storeList = list;
+    if (!storeList.length){
+      resetStore("這區查不到門市");
+      $("pickerMsg").textContent = "這個區域沒有查到門市，可以換個區域，或改成手動填寫。";
+      return;
+    }
+    fillStores("");
+    $("storeFilter").hidden = storeList.length < 8;
+  }catch(err){
+    resetStore("門市載入失敗");
+    $("pickerMsg").textContent = "門市資料暫時載入不到，已切換成手動填寫 🙏";
+    showManual(true);
+  }
+});
+
+function fillStores(q){
+  const s = $("selStore"), keep = $("storeId").value;
+  s.innerHTML = "";
+  const list = storeList.filter(x => !q || x.name.includes(q) || x.addr.includes(q) || x.id.includes(q));
+  s.appendChild(opt("", list.length ? `選擇門市（${list.length} 間）` : "沒有符合的門市"));
+  list.forEach(x => s.appendChild(opt(x.id, `${x.name}門市（${x.id}）`)));
+  s.disabled = false;
+  if (keep && list.some(x => x.id === keep)) s.value = keep;
+}
+$("storeFilter").addEventListener("input", e => fillStores(e.target.value.trim()));
+
+$("selStore").addEventListener("change", () => {
+  const x = storeList.find(s => s.id === $("selStore").value);
+  $("picker").classList.remove("bad");
+  if (!x){ $("picked").hidden = true; $("store").value = ""; $("storeId").value = ""; return; }
+  pickedAddr = x.addr;
+  $("store").value = x.name + "門市";
+  $("storeId").value = x.id;
+  $("picked").innerHTML = `✓ ${x.name}門市（店號 ${x.id}）<br><small>${x.addr}</small>`;
+  $("picked").hidden = false;
+});
+
+function showManual(on){
+  $("manualBox").hidden = !on; $("manualLink").hidden = !on;
+  $("selCity").closest(".sel-row").hidden = on;
+  ["storeFilter","selStore","picked","toManual"].forEach(id => { if (on) $(id).hidden = true; });
+  if (!on){ $("selStore").hidden = false; $("toManual").hidden = false; $("pickerMsg").textContent = "";
+    if ($("selStore").value) $("selStore").dispatchEvent(new Event("change")); else { $("store").value = ""; $("storeId").value = ""; } }
+  $("picker").classList.remove("bad");
+  $("pickErr").hidden = on;
+}
+$("toManual").addEventListener("click", () => showManual(true));
+$("toPicker").addEventListener("click", () => showManual(false));
+
+/* 驗證 */
+function check(id, ok){ $(id).classList.toggle("bad", !ok); return ok; }
+["name","phone","ig","store","storeId"].forEach(k => $(k).addEventListener("input", () => {
+  const f = $(k).closest(".field"); f && f.classList.remove("bad");
+}));
+
+$("orderForm").addEventListener("submit", async e => {
+  e.preventDefault();
+  const v = k => $(k).value.trim();
+  const msg = $("formMsg");
+  const c = calc();
+  let ok = true;
+  ok = check("f-name", v("name").length > 0) && ok;
+  ok = check("f-phone", /^09\d{8}$/.test(v("phone"))) && ok;
+  ok = check("f-ig", v("ig").replace("@","").length > 0) && ok;
+  if (!$("manualBox").hidden){
+    ok = check("f-store", v("store").length > 0) && ok;
+    ok = check("f-storeid", /^\d{6}$/.test(v("storeId"))) && ok;
+  } else {
+    ok = check("picker", v("store").length > 0 && /^\d{6}$/.test(v("storeId"))) && ok;
+  }
+
+  if (c.n === 0){ msg.textContent = "請先選擇顏色與數量"; return; }
+  if (!ok){ msg.textContent = "請確認標紅色的欄位"; document.querySelector(".field.bad input, .picker.bad select")?.focus(); return; }
+  if (!$("agree").checked){ msg.textContent = "請勾選「下單後不棄單」"; return; }
+  if (!$("agree2").checked){ msg.textContent = "請勾選「大約兩週出貨」"; return; }
+
+  const ig = "@" + v("ig").replace(/^@+/, "");
+  const data = {
+    name: v("name"), phone: v("phone"), ig,
+    store: v("store"), storeId: v("storeId"),
+    yellow: qty.yellow, white: qty.white, qty: c.n,
+    subtotal: c.sub, shipping: c.ship, total: c.total,
+    note: v("note")
+  };
+
+  const btn = $("submitBtn");
+  btn.disabled = true; btn.textContent = "送出中…"; msg.textContent = "";
+  try{
+    await fetch(SCRIPT_URL, { method: "POST", mode: "no-cors", body: new URLSearchParams(data) });
+    showDone(data);
+  }catch(err){
+    msg.textContent = "送出失敗，請檢查網路後再試一次，或直接私訊 @smooch_home";
+    btn.disabled = false; btn.textContent = "送出訂單";
+  }
+});
+
+function showDone(d){
+  const esc = s => String(s).replace(/[&<>"]/g, ch => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[ch]));
+  const kv = (a,b,cls="") => `<div class="kv ${cls}"><span>${a}</span><span>${b}</span></div>`;
+  let items = "";
+  if (d.yellow) items += kv("黃色氣球燈", `${d.yellow} 顆 × ${money(PRICE)}`);
+  if (d.white)  items += kv("白色氣球燈", `${d.white} 顆 × ${money(PRICE)}`);
+  $("recapItems").innerHTML = items +
+    kv("商品小計", money(d.subtotal)) +
+    kv("運費（7-11 交貨便）", d.shipping ? money(d.shipping) : "免運") +
+    kv("應付金額", money(d.total), "total");
+  $("recapShip").innerHTML =
+    kv("收件人", esc(d.name)) +
+    kv("手機", esc(d.phone)) +
+    kv("IG", esc(d.ig)) +
+    kv("取貨門市", `${esc(d.store)}（${esc(d.storeId)}）${pickedAddr && $("manualBox").hidden ? `<small>${esc(pickedAddr)}</small>` : ""}`);
+  $("payAmt").textContent = money(d.total);
+  $("payAmt2").textContent = money(d.total);
+  $("copyAmt").dataset.copy = String(d.total);
+  $("orderForm").style.display = "none";
+  $("done").style.display = "block";
+  $("order").scrollIntoView({ behavior: "smooth", block: "start" });
+}
+document.querySelectorAll(".copy").forEach(btn => btn.addEventListener("click", async () => {
+  const t = btn.dataset.copy;
+  try { await navigator.clipboard.writeText(t); }
+  catch(e){ const ta = document.createElement("textarea"); ta.value = t; document.body.appendChild(ta); ta.select(); document.execCommand("copy"); ta.remove(); }
+  btn.textContent = "已複製"; btn.classList.add("ok");
+  setTimeout(() => { btn.textContent = "複製"; btn.classList.remove("ok"); }, 1500);
+}));
+
+render();
+</script>
+</body>
+</html>
